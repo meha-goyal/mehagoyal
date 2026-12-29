@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meha Goyal | Healthcare and technology</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Figtree:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffcfd;--ink:#24374d;--soft:#5d6b7c;--pink:#ffd3e4;--blue:#d3ecfb;--gold:#a87f1c;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#111d2d;--ink:#eef2f7;--soft:#aab6c5;--pink:#4a2a41;--blue:#1b3a55;--gold:#e3bd62;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:300 1.05rem/1.75 Figtree,system-ui,sans-serif}
+h1,h2,summary{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.2}
+h1{font-size:clamp(3rem,9vw,5rem)}
+h2{font-size:2rem;font-style:italic;margin-bottom:1.5rem}
+a{color:inherit;text-underline-offset:5px;text-decoration:underline 1px var(--gold)}
+header,section{max-width:42rem;margin:auto;padding:1.5rem}
+header{text-align:center;padding-block:6rem 2rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background-image:radial-gradient(ellipse 60% 30rem at 20% 0,var(--pink),transparent),radial-gradient(ellipse 60% 30rem at 80% 6rem,var(--blue),transparent);background-repeat:no-repeat}
+.map{display:block;width:100%;margin-top:3rem;overflow:visible}
+.map path{fill:none;stroke:var(--gold);stroke-width:2;stroke-dasharray:2 8;stroke-linecap:round}
+.map circle{fill:var(--bg);stroke:var(--gold);stroke-width:2}
+.map text{fill:var(--ink);font:italic 500 24px "Cormorant Garamond",Georgia,serif;text-anchor:middle}
+.map a:hover circle,.map a:focus-visible circle{fill:var(--gold)}
+.lead{color:var(--soft);max-width:28rem;margin:1rem auto 0}
+section{padding-block:3.5rem}
+section p+p{margin-top:1rem}
+details{position:relative;border-left:1px solid var(--gold);padding:0 0 1.75rem 1.75rem}
+details::before{content:"";position:absolute;left:-5px;top:.55rem;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--gold)}
+details[open]::before{background:var(--gold)}
+summary{font-size:1.35rem;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--gold)}
+details p{color:var(--soft);margin-top:.5rem}
+#contact{text-align:center}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Meha Goyal</h1>
+  <p class="lead">Software engineer at Meta, interested in building AI that improves healthcare and patient outcomes.</p>
+<nav aria-label="Sections"><svg class="map" viewBox="0 0 600 130"><path d="M60 80C110 80 160 35 220 35S320 85 385 85S480 40 540 40"/><a href="#about"><circle cx="60" cy="80" r="8"/><text x="60" y="115">about</text></a><a href="#experience"><circle cx="220" cy="35" r="8"/><text x="220" y="18">experience</text></a><a href="#projects"><circle cx="385" cy="85" r="8"/><text x="385" y="120">projects</text></a><a href="#contact"><circle cx="540" cy="40" r="8"/><text x="540" y="23">say hello</text></a></svg></nav>
+</header>
+
+
+<section id="about">
+  <h2>About me</h2>
+  <p>At the University of Michigan, I led Michigan Neuroprosthetics, where we built 3D-printed prosthetics for children. It taught me that the best technology pairs ambitious ideas with a close understanding of what patients need.</p>
+  <p>I’m excited by technical advances, especially in AI, and I want to help build ones that make a real difference for patients.</p>
+  <p>I studied computer science and business, and I’m now completing a part-time Master’s in Health Data Science at Dartmouth’s Geisel School of Medicine alongside my full-time role.</p>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <details open><summary>Meta · Software Engineer (2025 to present)</summary><p>I work on Meta’s AI models in the healthtech space. Before that, I built business AI and marketing message experiences.</p></details>
+  <details><summary>Meta · Software Engineering Intern (2024)</summary><p>Built data pipelines and APIs that help businesses find and resolve WhatsApp Cloud API message errors.</p></details>
+  <details><summary>Amazon Web Services · Software Development Engineering Intern (2023)</summary><p>Created an auditor that cross-checks usage billing for MSK Serverless clusters, so operators can catch discrepancies early.</p></details>
+  <details><summary>PayPal · Software Engineering Intern (2022)</summary><p>Built a client-facing dashboard for monitoring usage of JunoDB, PayPal’s NoSQL data store.</p></details>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <details open><summary>Michigan Neuroprosthetics (2021–2025)</summary><p>As president, I led a team building affordable (under $200), customizable 3D-printed prosthetics for children, working with the Syrian American Medical Society.</p></details>
+</section>
+
+<section id="contact">
+  <h2>Say hello</h2>
+  <p><a href="mailto:mehagoyal123@gmail.com">Email me</a> · <a href="https://www.linkedin.com/in/mehagoyal/">LinkedIn</a> · <a href="https://github.com/meha-goyal">GitHub</a></p>
+</section>
+
+</body>
+</html>
